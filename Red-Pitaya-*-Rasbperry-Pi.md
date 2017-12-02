@@ -17,4 +17,7 @@ After MUCH looking around and reading, the block diagram below is what I set out
 I didn’t have all the pieces of this block diagram in mind initially – but this is what took form over the next half year.
 
 # Table of Contents
+[My First Board Design](https://github.com/ka6s/rp_adapter/wiki/My-First-Board-Design)
+[[Low Noise Amplifier](https://github.com/ka6s/rp_adapter/wiki/The-LNA)
+
 
