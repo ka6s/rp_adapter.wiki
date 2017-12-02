@@ -14,3 +14,9 @@ Enter Red Pitaya and the HPSDR variant provided by Pavel Demin.
 
 After MUCH looking around and reading, the block diagram below is what I set out to construct.
 
+![](https://github.com/ka6s/rp_adapter/blob/master/BlockDiag.jpg)
+
+I didn’t have all the pieces of this block diagram in mind initially – but this is what took form over the next half year.
+
+# Table of Contents
+
