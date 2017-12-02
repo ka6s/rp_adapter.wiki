@@ -41,7 +41,7 @@ I didn’t have all the pieces of this block diagram in mind initially – but t
 
 [Knobs](https://github.com/ka6s/rp_adapter/wiki/Knobs)
 
-[Auxiliary Ppower for the Raspberry Pi](file:///home/stevew/rp_website/AuxPower.html)
+[Auxiliary Power for the Raspberry Pi](https://github.com/ka6s/rp_adapter/wiki/Auxiliary-Power-for-the-Raspberry-Pi)
 
 [Filter Interface](https://github.com/ka6s/rp_adapter/wiki/Filter-Interface)
 
