@@ -1,5 +1,3 @@
-# Red Pitaya * Rasbperry Pi
-
 This story begins with finding out about the Red Pitaya – and starting down the road of bringing into being one of my long held dreams as an amateur radio operator (KA6S by the way). I’ve always wanted to build a complete transceiver. Not just a kit, but something that I understood from the ground up. Something I KNEW I could fix! This has been a long time coming considering that I’ve been at this since 1974!
 
 To start from the beginning I’ve been enthralled with the High Performance Software Defined Radio (HPSDR) project since its relatively early days. I purchased each of their product boards as they came out. I even worked a little on the project doing some verilog work (my day job) but for various reasons I stood back from that effort and let others proceed.
