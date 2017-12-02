@@ -8,5 +8,5 @@ As of today there are multiple choices for the SDR application – and Pavel has
 
 Please find links to various “project stories” below:
 
-RP^2 - Red Pitaya * Raspberry Pi
+[RP^2 - Red Pitaya * Raspberry Pi](https://github.com/ka6s/rp_adapter/wiki/RPIntro)
 
