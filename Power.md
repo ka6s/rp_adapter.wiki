@@ -1,0 +1,11 @@
+Well – that is an interesting question. What would I use to power all these boards?
+
+TAPR to the rescue.
+
+I had an LPU from the OpenHPSDR project for my original SDR – so I went and bought another one of those!
+
+[LPU Link](http://www.tapr.org/kits_lpu.html)
+
+Enough said about that!
+
+Next:
