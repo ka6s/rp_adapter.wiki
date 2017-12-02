@@ -15,9 +15,11 @@ Turns out NOT to be a problem. I just changed out the 12V regulator to a 5V regu
 With the change over to 5V - a new interface was required - dexcribed in Filter Interface to provide connectivity to the newly acquired filter cards and 10W Amplifier.  The 10W Amp already had a "pre-amp" in it, so I didn't require the original 1W PA - built in to purchased 10W amp.  The amp is still part of the design, but not required to be populated.
 
 This link to ebay shows the HF Band Pass filter used:  [BPF Filter](https://www.ebay.com/itm/HF-BPF-band-pass-filter-RTL-SDR-HERMES-ODYSSEY-HiQSDR-Red-Pitaya-transceiver/332074659425?hash=item4d51312e61:g:LTUAAOSwHsRYDJ1I)
+
 This link to ebay shows the Low Pass filter used:[LPF](https://www.ebay.com/itm/LPF-HF-for-SDR-HERMES-Odyssey-HiQSDR-WSPR-Raspberry-Pi-20W-Low-Pass-Filter/332034841144?hash=item4d4ed19a38:g:BLIAAOSwn7JYCnTU)
 
 This link to ebay shows the [10 W Amplifier](https://www.ebay.com/itm/10W-HF-PA-10-watts-13-5v-HF-amplifier-for-HAM-radio-CW-SSB-FM-digital/332237134236?hash=item4d5ae0599c:g:LcEAAOSwux5YNJ3f)
+
 he only problem I had with these boards is hat the 10W Amplifier shut down when it was keyed - I added some significant bypass filtering at the power input to the board and the problem was solved.
 
 I scanned the EB104 filters and found these to be about 20db better for insertion loss - but this is likely a problem with MY EB104.ru BPF board.
