@@ -19,4 +19,8 @@ The picture below shows this board.
 
 ![](https://github.com/ka6s/rp_adapter/blob/master/swr.jpg)
 
-Next:
+The SWR circuit was "inadequate" and has never been debugged - I need to do another layout and take another whack at this function.
+
+All the connectors to the filters, etc are on the back of the board.
+
+
