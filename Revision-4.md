@@ -1,4 +1,4 @@
-ersion 4 – I got rid of the wires, and have the CODEC mounting in place. The picture below shows it clearly.. It is the vertical connector in the lower right just to the left of the smaller DB15 connector. (Low pass filter connection).
+Version 4 – I got rid of the wires, and have the CODEC mounting in place. The picture below shows it clearly.. It is the vertical connector in the lower right just to the left of the smaller DB15 connector. (Low pass filter connection).
 
 ![](https://github.com/ka6s/rp_adapter/blob/master/ver4.jpg)
 
