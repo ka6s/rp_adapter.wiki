@@ -8,4 +8,4 @@ I had an LPU from the OpenHPSDR project for my original SDR – so I went and bo
 
 Enough said about that!
 
-Next:
+Next: [Putting it all Together](https://github.com/ka6s/rp_adapter/wiki/Putting-it-all-Together)
