@@ -46,4 +46,4 @@ his lead to other questions:
 
 3) How do you control the pre-filtering?
 
-Next: 
+Next: [Low Noise Amplifier](https://github.com/ka6s/rp_adapter/wiki/The-LNA)
