@@ -18,6 +18,8 @@ This link to ebay shows the HF Band Pass filter used:  [BPF Filter](https://www.
 
 ![](https://www.ebay.com/itm/HF-BPF-band-pass-filter-RTL-SDR-HERMES-ODYSSEY-HiQSDR-Red-Pitaya-transceiver/332074659425?hash=item4d51312e61:g:LTUAAOSwHsRYDJ1I)
 
+![](https://www.ebay.com/itm/HF-BPF-band-pass-filter-RTL-SDR-HERMES-ODYSSEY-HiQSDR-Red-Pitaya-transceiver/332074659425?hash=item4d51312e61:g:LTUAAOSwHsRYDJ1I)
+
 This link to ebay shows the Low Pass filter used:[LPF](https://www.ebay.com/itm/LPF-HF-for-SDR-HERMES-Odyssey-HiQSDR-WSPR-Raspberry-Pi-20W-Low-Pass-Filter/332034841144?hash=item4d4ed19a38:g:BLIAAOSwn7JYCnTU)
 
 This link to ebay shows the [10 W Amplifier](https://www.ebay.com/itm/10W-HF-PA-10-watts-13-5v-HF-amplifier-for-HAM-radio-CW-SSB-FM-digital/332237134236?hash=item4d5ae0599c:g:LcEAAOSwux5YNJ3f)
