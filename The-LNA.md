@@ -16,4 +16,4 @@ I got mine from here:
 
 [LNA Source Link](http://lna4all.blogspot.com/)
 
-Next: 
+Next: [Filter Control Level Shifters](https://github.com/ka6s/rp_adapter/wiki/Filter-Control---Level-Shifters)
