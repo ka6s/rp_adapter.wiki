@@ -12,4 +12,4 @@ I DID fix the mechanical issues with Red Pitaya – Notice the big cut out in th
 
 Another issue is that the LPU regulators get REAL hot – between that and the RP eventually becoming heat sensitive – fans are a requirement. ANY air movement here take the entire issue away -but without it – you will burn yourself on those heat sinks!
 
-Next:
+Next: [Revision 3](https://github.com/ka6s/rp_adapter/wiki/Revision-3)
