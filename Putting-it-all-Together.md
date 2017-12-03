@@ -29,6 +29,6 @@ Should be a cake walk- I’ve prototyped most of this – and I designed the Pso
 
 Well – not so much.
 
-Next:
+Next: [Debugging Revision 1](https://github.com/ka6s/rp_adapter/wiki/Debug-Revision-1)
 
 
