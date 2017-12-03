@@ -25,5 +25,5 @@ I also learned what happens when you un-plug the level shifter card from the Red
 
 That hurt!
 
-Next:
+Next: [Power Amp - 1 Watt](https://github.com/ka6s/rp_adapter/wiki/1-Watt-PA)
 
