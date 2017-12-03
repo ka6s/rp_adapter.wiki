@@ -30,7 +30,7 @@ Finally, the picture below with a fully functional 20W transceiver and control, 
 
 ![](https://github.com/ka6s/rp_adapter/blob/master/rev3_with_raspberrypi.jpg)
 
-Next:
+Next: [Revision 4](https://github.com/ka6s/rp_adapter/wiki/Revision-4)
 
 
 
