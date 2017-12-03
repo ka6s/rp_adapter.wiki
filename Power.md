@@ -7,12 +7,13 @@ I had an LPU from the OpenHPSDR project for my original SDR – so I went and bo
 [LPU Link](http://www.tapr.org/kits_lpu.html)
 
 Top View
+
 ![](http://www.tapr.org/images/LPU_TOP_smA.jpeg)
 
 Bottom View
+
 ![](http://www.tapr.org/images/LPU_bot_sm.jpeg)
 
-![](www.tapr.org/images/LPU_bot_sm.jpeg)
 
 Enough said about that!
 
